@@ -1,0 +1,90 @@
+.user-card {
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+  border-radius: 16px !important;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  background: linear-gradient(#e7e1e1, #f5f3f3);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.user-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.avatar-container {
+align-self: center;
+  padding: 10px;
+  background: linear-gradient(135deg, #6f6a6a, #ececec);
+}
+
+.avatar-img {
+  width: 140px;
+  height: 140px;
+  border-radius: 10%;
+  border: 3px solid #f0f0f0;
+  background: #fff;
+  object-fit: cover;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.user-name {
+  font-size: 24px;
+  font-weight: 600;
+  color: #333;
+}
+
+.user-info {
+  line-height: 1.5;
+}
+
+.user-info-h{
+    font-size: 16px;
+    font-weight:500;
+    color: #555;
+    line-height: 1.5;
+    margin: 4px 0;
+
+}
+
+.user-info-p {
+  font-size: 14px;
+  color: #555;
+  line-height: 1.5;
+  margin: 4px 0;
+}
+
+
+.action-like {
+  font-size: 24px;
+  color: #888;
+  transition: color 0.2s;
+}
+
+.action-like:hover {
+  color: #ff4d4f;
+}
+
+.liked {
+  color: #ff4d4f !important;
+}
+
+.action-edit {
+  font-size: 24px;
+  color: #1890ff;
+}
+
+.action-edit:hover {
+  color: #40a9ff;
+}
+
+.action-delete {
+  font-size: 24px;
+  color: #ff7875;
+}
+
+.action-delete:hover {
+  color: #ff4d4f;
+}
